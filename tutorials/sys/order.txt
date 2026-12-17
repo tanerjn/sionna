@@ -1,0 +1,24 @@
+7 notebooks are the sionna.sys (system-level simulation) tutorials. They zoom out from a single transmitter-receiver link to multi-cell networks, resource allocation, and interference management.
+
+Here is the best order to work through them:
+1. Network Geometry & Link Abstraction (Foundations)
+
+    HexagonalGrid.ipynb — Builds the cellular network layout (base station sites, sectors, and user placement).
+
+    PHY_Abstraction.ipynb — Shows how to replace full, slow physical-layer simulations with fast SINR-to-BLER lookup tables so you can simulate many users and cells at once.
+
+2. Core Radio Resource Management (RRM)
+
+    Power_Control.ipynb — Controls transmit power across users/cells to balance signal quality and inter-cell interference.
+
+    LinkAdaptation.ipynb — Dynamically picks the right Modulation and Coding Scheme (MCS) based on current channel quality (CQI/SINR).
+
+    Scheduling.ipynb — Decides which users get which time/frequency resources (e.g., Proportional Fair, Round Robin).
+
+3. Putting It All Together
+
+    End-to-End_Example.ipynb — Combines everything above (grid, link abstraction, power control, link adaptation, and scheduling) into a complete multi-cell system-level simulation.
+
+4. Bridging to Ray Tracing
+
+    SYS_Meets_RT.ipynb — Replaces statistical channel models in the system-level simulator with realistic 3D ray-traced channels from sionna.rt. (Run this after you've gone through the basic RT tutorials.)
