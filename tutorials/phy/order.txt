@@ -1,0 +1,46 @@
+23 notebooks in sionna.phy, grouped by difficulty and concept so each notebook builds on the previous one.
+Phase 1: Getting Started & Core Basics
+
+Learn the Sionna API, basic link simulation, and GPU execution before diving into complex wireless stacks.
+
+    Hello_World.ipynb — Minimal first simulation to verify your setup works.
+
+    Discover_Sionna.ipynb — Big-picture overview of Sionna's components and capabilities.
+
+    Sionna_tutorial_part1.ipynb — Core concepts: tensors, channel models, and building blocks.
+
+    Sionna_tutorial_part2.ipynb — Adding channel coding (FEC) and running end-to-end BER simulations.
+
+    Sionna_tutorial_part3.ipynb — Differentiability, gradients, and integrating machine learning.
+
+    Sionna_tutorial_part4.ipynb — Advanced features, performance optimization, and GPU tips.
+
+Phase 2: Channel Coding & Modulation Foundations
+
+Understand how bits are protected, interleaved, mapped, and shaped before being transmitted.
+7. Bit_Interleaved_Coded_Modulation.ipynb — Standard coded modulation (BICM) pipeline.
+8. Pulse_Shaping_Basics.ipynb — Converting discrete symbols into continuous-time waveforms.
+9. Evolution_of_FEC.ipynb — Historical look at Forward Error Correction codes.
+10. 5G_Channel_Coding_Polar_vs_LDPC_Codes.ipynb — Deep dive comparing 5G NR Polar and LDPC codes.
+11. Introduction_to_Iterative_Detection_and_Decoding.ipynb — Turbo-like iterative processing between detector and decoder.
+Phase 3: MIMO, OFDM & 5G NR Link-Level Systems
+
+Move from basic single-antenna links to modern multi-antenna, multi-carrier 5G architectures.
+12. Simple_MIMO_Simulation.ipynb — Introductory multi-antenna transmission and detection.
+13. OFDM_MIMO_Detection.ipynb — Combining OFDM with MIMO detection algorithms.
+14. MIMO_OFDM_Transmissions_over_CDL.ipynb — Using 3GPP Clustered Delay Line (CDL) channel models.
+15. 5G_NR_PUSCH.ipynb — Full 5G NR Physical Uplink Shared Channel simulation.
+16. Realistic_Multiuser_MIMO_Simulations.ipynb — Multi-user MIMO with realistic channel estimation and imperfections.
+17. Superimposed_Pilots.ipynb — Advanced channel estimation technique using superimposed pilots.
+Phase 4: Machine Learning & Differentiable Comms
+
+Apply deep learning directly to the physical layer using the foundation from Phase 1–3.
+18. Weighted_BP_Algorithm.ipynb — Trainable/neural Belief Propagation decoder.
+19. Autoencoder.ipynb — End-to-end learned communication system (transmitter + receiver).
+20. Neural_Receiver.ipynb — Building a neural network-based OFDM receiver.
+Phase 5: Ray Tracing Bridge & Specialized Topics
+
+Connect sionna.phy to sionna.rt (ray tracing) and explore specialized channels.
+21. CIR_Dataset.ipynb — Loading and working with external Channel Impulse Response datasets.
+22. Link_Level_Simulations_with_RT.ipynb — Plugging sionna.rt ray-traced channels directly into a sionna.phy link simulation (great transition point into the RT tutorials).
+23. Optical_Lumped_Amplification_Channel.ipynb — Optional/niche tutorial for optical fiber communication rather than wireless.
